@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma Liste de Tâches</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Ma Liste de Tâches</h1>
+        
+        <form id="task-form">
+            <input type="text" id="task-input" placeholder="Ajouter une nouvelle tâche..." required>
+            <button type="submit" id="add-task">Ajouter</button>
+        </form>
+
+        <div class="tasks-filter">
+            <button class="filter-btn active" data-filter="all">Toutes</button>
+            <button class="filter-btn" data-filter="active">Actives</button>
+            <button class="filter-btn" data-filter="completed">Complétées</button>
+        </div>
+
+        <ul id="tasks-list"></ul>
+
+        <div class="tasks-actions">
+            <button id="clear-completed">Effacer les tâches complétées</button>
+            <span id="tasks-count">0 tâches restantes</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
