@@ -13,8 +13,10 @@ body {
 }
 
 .container {
-    max-width: 600px;
-    margin: 0 auto;
+    display: flexbox;
+    margin-left: 20%;
+    margin-top: 100px;
+    max-width: 800px;
     background: rgba(255, 255, 255, 0.95);
     border-radius: 15px;
     padding: 2rem;
